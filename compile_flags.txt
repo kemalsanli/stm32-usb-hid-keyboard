@@ -1,0 +1,6 @@
+-xc
+-std=c99
+-Wall
+-Wextra
+-I./firmware/Core/Inc
+-I./tests/host

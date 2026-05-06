@@ -1,0 +1,6 @@
+.worktrees/
+.DS_Store
+.claude/
+
+# Host-side test build artefacts
+tests/host/build/

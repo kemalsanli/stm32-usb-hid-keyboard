@@ -1,0 +1,3 @@
+config load firmware/stm32-hid-kb.ioc
+project generate firmware
+exit
